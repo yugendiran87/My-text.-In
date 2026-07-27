@@ -1,0 +1,502 @@
+order_id,customer_name,country,order_date,quantity,unit_price,order_total
+ORD2047,Elena Petrova,United States,2026-04-21,3,26.97,80.91
+ORD2345,Elena Petrova,Canada,2026-05-30,3,46.38,139.14
+ORD2284,Carla Diaz,United States,2026-06-22,9,51.12,460.08
+ORD2221,Farid Hossain,United States,2026-07-18,7,47.67,333.69
+ORD2239,Alice Chen,United States,2026-04-16,4,55.6,222.4
+ORD2168,Hiro Tanaka,United States,2026-02-04,8,31.16,249.28
+ORD2223,Alice Chen,United Kingdom,2026-03-09,6,61.35,368.1
+ORD2189,Dev Patel,United States,2026-05-23,2,49.7,99.4
+ORD2378,Bob Martinez,United States,2026-01-18,10,43.54,435.4
+ORD2192,Elena Petrova,United States,2026-07-09,8,58.61,468.88
+ORD2117,Grace Kim,United States,2026-07-05,2,51.52,103.04
+ORD2232,Carla Diaz,United States,2026-05-28,8,66.82,534.56
+ORD2110,Elena Petrova,Canada,2026-03-31,9,65.92,593.28
+ORD2147,Farid Hossain,United Kingdom,2026-05-15,11,53.85,592.35
+ORD2320,Bob Martinez,United Kingdom,2026-02-01,6,33.19,199.14
+ORD2067,Carla Diaz,United Kingdom,2026-01-16,6,58.1,348.6
+ORD2090,Grace Kim,Canada,2026-07-15,1,50.52,50.52
+ORD2438,Hiro Tanaka,Canada,2026-04-11,8,45.67,365.36
+ORD2328,Farid Hossain,United Kingdom,2026-04-11,5,53.54,267.7
+ORD2298,Alice Chen,United States,2026-06-23,5,44.33,221.65
+ORD2066,Dev Patel,United Kingdom,2026-04-16,10,54.91,549.1
+ORD2027,Farid Hossain,United Kingdom,2026-04-20,9,36.05,324.45
+ORD2260,Alice Chen,United States,2026-04-23,6,45.225,271.35
+ORD2311,Dev Patel,Canada,2026-04-27,3,32.84,98.52
+ORD2146,Dev Patel,Canada,2026-01-04,10,49.24,492.4
+ORD2466,Farid Hossain,Canada,2026-01-20,4,61.84,247.36
+ORD2102,Elena Petrova,United States,2026-02-15,2,57.55,115.1
+ORD2423,Bob Martinez,United States,2026-04-30,5,45.225,226.12
+ORD2347,Bob Martinez,United Kingdom,2026-05-10,10,27.5,275.0
+ORD2408,Elena Petrova,United Kingdom,2026-05-13,4,39.38,157.52
+ORD2031,Bob Martinez,United Kingdom,2026-02-02,3,61.01,183.03
+ORD2492,Hiro Tanaka,United Kingdom,2026-06-25,6,41.41,248.46
+ORD2034,Alice Chen,United States,2026-03-14,8,35.04,280.32
+ORD2132,Dev Patel,United States,2026-01-09,1,48.19,48.19
+ORD2172,Alice Chen,United States,2026-06-24,4,49.75,199.0
+ORD2450,Farid Hossain,United States,2026-05-08,9,39.16,352.44
+ORD2142,Bob Martinez,United States,2026-02-02,1,49.28,49.28
+ORD2135,Dev Patel,United States,2026-05-29,6,14.82,88.92
+ORD2433,Grace Kim,United Kingdom,2026-03-17,10,36.84,368.4
+ORD2004,Carla Diaz,United Kingdom,2026-06-21,3,42.57,127.71
+ORD2366,Grace Kim,United States,2026-06-14,10,45.225,452.25
+ORD2441,Hiro Tanaka,United States,2026-04-22,4,48.17,192.68
+ORD2331,Alice Chen,United States,2026-06-12,11,50.02,550.22
+ORD2062,Farid Hossain,United Kingdom,2026-03-27,2,65.32,130.64
+ORD2224,Bob Martinez,Canada,2026-05-11,9,45.0,405.0
+ORD2180,Carla Diaz,United Kingdom,2026-01-04,1,46.78,46.78
+ORD2364,Dev Patel,United Kingdom,2026-06-11,9,61.67,555.03
+ORD2368,Carla Diaz,United Kingdom,2026-05-19,10,43.36,433.6
+ORD2065,Grace Kim,Canada,2026-02-21,5,36.63,183.15
+ORD2204,Alice Chen,United States,2026-01-03,8,31.83,254.64
+ORD2085,Alice Chen,United States,2026-03-21,9,37.01,333.09
+ORD2315,Carla Diaz,United Kingdom,2026-04-30,9,47.58,428.22
+ORD2497,Bob Martinez,United Kingdom,2026-02-05,6,34.97,209.82
+ORD2128,Elena Petrova,Canada,2026-04-22,2,40.83,81.66
+ORD2005,Grace Kim,United Kingdom,2026-05-15,7,34.56,241.92
+ORD2349,Carla Diaz,Canada,2026-03-31,9,31.94,287.46
+ORD2334,Alice Chen,Canada,2026-05-05,2,51.2,102.4
+ORD2304,Alice Chen,United Kingdom,2026-05-17,1,47.7,47.7
+ORD2339,Farid Hossain,United States,2026-03-09,2,42.76,85.52
+ORD2305,Alice Chen,Canada,2026-01-06,5,43.55,217.75
+ORD2261,Carla Diaz,United Kingdom,2026-03-14,9,55.23,497.07
+ORD2017,Alice Chen,United States,2026-01-18,10,39.73,397.3
+ORD2213,Dev Patel,United States,2026-03-19,1,56.81,56.81
+ORD2242,Hiro Tanaka,United States,2026-07-10,1,50.93,50.93
+ORD2472,Farid Hossain,United Kingdom,2026-07-11,3,48.76,146.28
+ORD2363,Alice Chen,United Kingdom,2026-04-09,11,51.37,565.07
+ORD2380,Elena Petrova,United States,2026-02-11,4,55.72,222.88
+ORD2233,Alice Chen,United States,2026-01-20,6,52.91,317.46
+ORD2119,Elena Petrova,United States,2026-06-25,7,38.65,270.55
+ORD2289,Dev Patel,United States,2026-03-22,7,46.78,327.46
+ORD2165,Alice Chen,Canada,2026-05-27,1,42.86,42.86
+ORD2191,Grace Kim,United Kingdom,2026-03-16,3,45.225,135.68
+ORD2187,Alice Chen,United Kingdom,2026-01-26,6,48.68,292.08
+ORD2386,Carla Diaz,United States,2026-07-15,6,52.13,312.78
+ORD2029,Grace Kim,Canada,2026-01-29,10,43.88,438.8
+ORD2490,Farid Hossain,United Kingdom,2026-06-26,1,24.76,24.76
+ORD2473,Hiro Tanaka,United Kingdom,2026-05-18,9,53.44,480.96
+ORD2208,Farid Hossain,Canada,2026-07-14,6,62.87,377.22
+ORD2444,Farid Hossain,United States,2026-06-15,6,50.09,300.54
+ORD2160,Alice Chen,United Kingdom,2026-05-21,11,40.53,445.83
+ORD2107,Alice Chen,Unknown,2026-01-21,3,50.38,151.14
+ORD2130,Carla Diaz,United Kingdom,2026-06-15,9,39.51,355.59
+ORD2344,Bob Martinez,Canada,2026-06-14,8,40.35,322.8
+ORD2481,Carla Diaz,Canada,2026-03-11,7,39.8,278.6
+ORD2300,Dev Patel,Canada,2026-05-13,2,39.74,79.48
+ORD2392,Hiro Tanaka,United States,2026-01-06,5,58.82,294.1
+ORD2343,Carla Diaz,United States,2026-02-25,1,65.79,65.79
+ORD2452,Hiro Tanaka,United Kingdom,2026-04-28,10,49.72,497.2
+ORD2290,Alice Chen,Canada,2026-01-27,10,41.89,418.9
+ORD2218,Elena Petrova,Canada,2026-06-20,2,46.51,93.02
+ORD2293,Dev Patel,United States,2026-02-23,4,5.71,22.84
+ORD2330,Carla Diaz,Canada,2026-04-26,2,45.225,90.45
+ORD2258,Elena Petrova,Canada,2026-05-22,9,45.225,407.02
+ORD2434,Dev Patel,United States,2026-02-22,8,39.9,319.2
+ORD2006,Carla Diaz,Unknown,2026-01-28,10,21.96,219.6
+ORD2430,Elena Petrova,United States,2026-01-08,8,49.36,394.88
+ORD2011,Bob Martinez,Canada,2026-02-10,1,47.97,47.97
+ORD2428,Grace Kim,Canada,2026-03-29,4,58.22,232.88
+ORD2092,Elena Petrova,United Kingdom,2026-05-03,3,45.225,135.68
+ORD2225,Carla Diaz,Unknown,2026-05-14,1,32.62,32.62
+ORD2411,Grace Kim,United States,2026-02-27,3,50.43,151.29
+ORD2329,Hiro Tanaka,United Kingdom,2026-05-05,8,61.17,489.36
+ORD2446,Elena Petrova,Canada,2026-05-08,10,27.7,277.0
+ORD2042,Alice Chen,United Kingdom,2026-05-13,4,44.13,176.52
+ORD2058,Grace Kim,United States,2026-02-21,9,50.61,455.49
+ORD2455,Grace Kim,Canada,2026-01-01,5,22.91,114.55
+ORD2078,Alice Chen,United States,2026-05-25,8,49.17,393.36
+ORD2485,Hiro Tanaka,United Kingdom,2026-05-15,4,34.81,139.24
+ORD2179,Bob Martinez,United States,2026-06-30,7,28.19,197.33
+ORD2427,Grace Kim,United States,2026-01-21,9,52.12,469.08
+ORD2101,Farid Hossain,United States,2026-06-02,1,11.49,11.49
+ORD2164,Alice Chen,Canada,2026-01-14,11,28.9,317.9
+ORD2247,Bob Martinez,United Kingdom,2026-05-17,9,43.27,389.43
+ORD2499,Bob Martinez,United States,2026-02-27,1,40.14,40.14
+ORD2159,Farid Hossain,United States,2026-02-17,11,57.92,637.12
+ORD2399,Alice Chen,Unknown,2026-01-16,3,51.67,155.01
+ORD2442,Hiro Tanaka,United States,2026-01-31,2,75.035,150.07
+ORD2341,Dev Patel,United States,2026-06-20,3,75.035,225.1
+ORD2018,Farid Hossain,Canada,2026-03-27,11,34.48,379.28
+ORD2040,Grace Kim,United States,2026-04-08,9,39.14,352.26
+ORD2268,Alice Chen,Unknown,2026-01-07,11,19.68,216.48
+ORD2197,Carla Diaz,United States,2026-06-19,2,29.95,59.9
+ORD2459,Grace Kim,United Kingdom,2026-04-18,6,30.09,180.54
+ORD2041,Farid Hossain,Canada,2026-01-10,9,43.89,395.01
+ORD2201,Dev Patel,United States,2026-07-02,3,49.15,147.45
+ORD2291,Dev Patel,United States,2026-06-20,11,40.73,448.03
+ORD2326,Dev Patel,Unknown,2026-06-24,9,48.09,432.81
+ORD2295,Hiro Tanaka,Canada,2026-01-27,5,11.54,57.7
+ORD2211,Farid Hossain,Unknown,2026-02-04,7,61.68,431.76
+ORD2173,Carla Diaz,United States,2026-04-06,2,54.96,109.92
+ORD2080,Elena Petrova,United States,2026-05-22,7,52.63,368.41
+ORD2046,Farid Hossain,United States,2026-01-26,8,51.5,412.0
+ORD2246,Carla Diaz,United Kingdom,2026-06-20,5,58.41,292.05
+ORD2093,Elena Petrova,Canada,2026-03-15,1,44.47,44.47
+ORD2394,Carla Diaz,United Kingdom,2026-07-19,6,63.93,383.58
+ORD2081,Dev Patel,United States,2026-02-03,2,50.64,101.28
+ORD2306,Carla Diaz,United States,2026-05-30,9,56.12,505.08
+ORD2238,Bob Martinez,Canada,2026-01-30,5,70.82,354.1
+ORD2461,Elena Petrova,United States,2026-02-02,4,58.96,235.84
+ORD2340,Carla Diaz,Canada,2026-03-19,4,65.39,261.56
+ORD2382,Bob Martinez,United States,2026-03-11,5,57.55,287.75
+ORD2429,Alice Chen,Canada,2026-07-13,8,31.21,249.68
+ORD2139,Grace Kim,Canada,2026-01-02,7,57.65,403.55
+ORD2106,Hiro Tanaka,United States,2026-01-30,7,43.49,304.43
+ORD2346,Elena Petrova,Canada,2026-07-08,9,49.67,447.03
+ORD2292,Dev Patel,United Kingdom,2026-06-08,6,49.76,298.56
+ORD2207,Grace Kim,Canada,2026-02-10,7,36.35,254.45
+ORD2322,Carla Diaz,Canada,2026-02-11,10,45.34,453.4
+ORD2388,Alice Chen,United Kingdom,2026-06-09,10,54.21,542.1
+ORD2095,Elena Petrova,United Kingdom,2026-01-11,9,60.26,542.34
+ORD2122,Carla Diaz,Canada,2026-05-10,11,45.225,497.48
+ORD2162,Alice Chen,Canada,2026-05-07,11,50.79,558.69
+ORD2023,Hiro Tanaka,United States,2026-03-05,11,29.86,328.46
+ORD2013,Carla Diaz,United Kingdom,2026-07-01,1,51.33,51.33
+ORD2061,Alice Chen,United Kingdom,2026-02-04,6,54.5,327.0
+ORD2422,Hiro Tanaka,Canada,2026-07-10,8,47.89,383.12
+ORD2039,Alice Chen,Canada,2026-07-01,9,45.225,407.02
+ORD2436,Grace Kim,Unknown,2026-03-06,3,49.2,147.6
+ORD2236,Grace Kim,United States,2026-04-03,1,53.11,53.11
+ORD2374,Bob Martinez,United States,2026-06-01,9,67.31,605.79
+ORD2484,Hiro Tanaka,Canada,2026-01-21,5,19.96,99.8
+ORD2098,Grace Kim,United Kingdom,2026-02-17,9,49.08,441.72
+ORD2256,Elena Petrova,United States,2026-07-03,7,47.94,335.58
+ORD2250,Dev Patel,United Kingdom,2026-04-01,9,47.89,431.01
+ORD2358,Grace Kim,Canada,2026-06-13,11,66.49,731.39
+ORD2383,Dev Patel,United States,2026-06-10,9,34.3,308.7
+ORD2379,Dev Patel,United States,2026-01-24,1,22.64,22.64
+ORD2314,Farid Hossain,Canada,2026-04-08,10,57.33,573.3
+ORD2464,Grace Kim,United States,2026-01-13,1,66.35,66.35
+ORD2127,Elena Petrova,United Kingdom,2026-07-08,8,50.91,407.28
+ORD2082,Grace Kim,Canada,2026-04-06,3,48.53,145.59
+ORD2489,Hiro Tanaka,United Kingdom,2026-02-27,10,46.12,461.2
+ORD2185,Grace Kim,United States,2026-02-05,9,50.62,455.58
+ORD2089,Dev Patel,Canada,2026-04-17,9,41.27,371.43
+ORD2488,Elena Petrova,United Kingdom,2026-01-06,7,45.225,316.58
+ORD2073,Alice Chen,United States,2026-01-31,8,57.57,460.56
+ORD2249,Hiro Tanaka,United States,2026-06-25,11,48.23,530.53
+ORD2171,Bob Martinez,United States,2026-01-16,2,25.06,50.12
+ORD2161,Bob Martinez,Canada,2026-07-17,10,40.59,405.9
+ORD2069,Elena Petrova,United Kingdom,2026-03-19,1,51.87,51.87
+ORD2294,Grace Kim,United States,2026-05-27,9,24.14,217.26
+ORD2091,Bob Martinez,United States,2026-02-15,5,37.39,186.95
+ORD2377,Bob Martinez,United States,2026-04-05,3,75.035,225.1
+ORD2491,Farid Hossain,United Kingdom,2026-04-25,1,30.43,30.43
+ORD2385,Alice Chen,Canada,2026-05-07,3,50.24,150.72
+ORD2125,Carla Diaz,United States,2026-02-20,10,27.22,272.2
+ORD2245,Hiro Tanaka,Canada,2026-02-20,10,48.76,487.6
+ORD2274,Farid Hossain,United States,2026-01-31,9,30.0,270.0
+ORD2059,Elena Petrova,United States,2026-05-04,6,45.97,275.82
+ORD2120,Grace Kim,Canada,2026-03-07,3,52.29,156.87
+ORD2012,Farid Hossain,United States,2026-03-30,4,34.94,139.76
+ORD2474,Dev Patel,United Kingdom,2026-06-04,6,57.57,345.42
+ORD2267,Dev Patel,United States,2026-07-08,6,31.8,190.8
+ORD2479,Alice Chen,United States,2026-03-23,10,44.47,444.7
+ORD2153,Carla Diaz,Canada,2026-07-10,2,75.035,150.07
+ORD2310,Dev Patel,Canada,2026-06-13,2,60.16,120.32
+ORD2157,Hiro Tanaka,United States,2026-02-01,4,28.71,114.84
+ORD2342,Farid Hossain,United Kingdom,2026-03-26,10,54.67,546.7
+ORD2186,Dev Patel,Canada,2026-03-10,4,49.37,197.48
+ORD2270,Dev Patel,United States,2026-02-18,9,54.09,486.81
+ORD2273,Elena Petrova,United Kingdom,2026-05-18,3,54.35,163.05
+ORD2414,Elena Petrova,United States,2026-03-28,4,39.79,159.16
+ORD2214,Dev Patel,United States,2026-05-24,9,42.89,386.01
+ORD2458,Carla Diaz,Canada,2026-06-22,1,62.54,62.54
+ORD2409,Elena Petrova,United States,2026-06-05,10,30.57,305.7
+ORD2424,Grace Kim,Canada,2026-05-24,10,61.37,613.7
+ORD2088,Hiro Tanaka,Canada,2026-05-08,8,75.035,600.28
+ORD2324,Hiro Tanaka,United States,2026-03-30,8,29.19,233.52
+ORD2131,Hiro Tanaka,United States,2026-07-17,2,40.64,81.28
+ORD2124,Hiro Tanaka,United States,2026-05-09,11,25.06,275.66
+ORD2174,Farid Hossain,United States,2026-04-01,7,64.71,452.97
+ORD2318,Farid Hossain,United Kingdom,2026-06-24,1,32.73,32.73
+ORD2014,Alice Chen,United States,2026-01-01,10,52.53,525.3
+ORD2404,Bob Martinez,United Kingdom,2026-04-02,3,37.6,112.8
+ORD2449,Bob Martinez,United States,2026-02-25,3,35.88,107.64
+ORD2123,Carla Diaz,United Kingdom,2026-03-06,10,30.55,305.5
+ORD2138,Alice Chen,United States,2026-04-02,6,54.46,326.76
+ORD2111,Grace Kim,United States,2026-02-05,8,49.72,397.76
+ORD2051,Farid Hossain,United Kingdom,2026-06-01,4,49.66,198.64
+ORD2425,Hiro Tanaka,Canada,2026-05-25,10,51.55,515.5
+ORD2112,Hiro Tanaka,United States,2026-01-08,11,48.08,528.88
+ORD2009,Alice Chen,United Kingdom,2026-04-04,10,53.61,536.1
+ORD2019,Elena Petrova,United Kingdom,2026-02-09,10,50.91,509.1
+ORD2016,Hiro Tanaka,United States,2026-01-05,4,49.16,196.64
+ORD2272,Bob Martinez,Canada,2026-02-24,8,53.26,426.08
+ORD2000,Grace Kim,United States,2026-01-27,7,38.88,272.16
+ORD2355,Alice Chen,United Kingdom,2026-06-08,9,41.25,371.25
+ORD2105,Bob Martinez,Canada,2026-01-25,4,18.63,74.52
+ORD2372,Grace Kim,United Kingdom,2026-04-18,8,26.85,214.8
+ORD2407,Alice Chen,United States,2026-07-01,1,47.1,47.1
+ORD2494,Carla Diaz,United States,2026-07-14,8,40.2,321.6
+ORD2445,Hiro Tanaka,United States,2026-02-04,8,42.68,341.44
+ORD2230,Elena Petrova,Canada,2026-06-02,6,35.3,211.8
+ORD2432,Elena Petrova,United States,2026-03-29,6,47.63,285.78
+ORD2070,Hiro Tanaka,United Kingdom,2026-05-06,1,27.28,27.28
+ORD2325,Carla Diaz,United States,2026-02-01,5,49.87,249.35
+ORD2257,Elena Petrova,United States,2026-02-11,9,44.42,399.78
+ORD2285,Elena Petrova,United Kingdom,2026-01-12,10,22.89,228.9
+ORD2038,Farid Hossain,United Kingdom,2026-07-02,5,51.51,257.55
+ORD2150,Alice Chen,Canada,2026-04-06,5,62.11,310.55
+ORD2350,Elena Petrova,Canada,2026-01-24,8,38.33,306.64
+ORD2465,Elena Petrova,United States,2026-01-17,11,40.23,442.53
+ORD2163,Carla Diaz,United States,2026-01-07,7,25.8,180.6
+ORD2167,Elena Petrova,United States,2026-04-03,5,31.56,157.8
+ORD2487,Alice Chen,Canada,2026-01-20,10,36.63,366.3
+ORD2206,Alice Chen,United Kingdom,2026-01-08,1,38.39,38.39
+ORD2244,Grace Kim,United States,2026-02-09,7,48.17,337.19
+ORD2188,Dev Patel,United States,2026-01-17,4,45.225,180.9
+ORD2439,Farid Hossain,United States,2026-04-23,8,35.16,281.28
+ORD2482,Farid Hossain,United States,2026-05-01,5,45.88,229.4
+ORD2145,Dev Patel,United Kingdom,2026-03-08,2,47.92,95.84
+ORD2277,Carla Diaz,United Kingdom,2026-01-17,6,56.15,336.9
+ORD2435,Farid Hossain,United States,2026-06-17,10,46.67,466.7
+ORD2453,Hiro Tanaka,Canada,2026-03-06,2,52.93,105.86
+ORD2351,Carla Diaz,United States,2026-07-09,11,41.85,460.35
+ORD2401,Dev Patel,United Kingdom,2026-02-28,5,45.225,226.12
+ORD2412,Bob Martinez,United States,2026-06-26,7,75.035,525.24
+ORD2307,Alice Chen,United Kingdom,2026-02-10,3,47.54,142.62
+ORD2286,Farid Hossain,United Kingdom,2026-04-27,3,49.94,149.82
+ORD2400,Hiro Tanaka,Canada,2026-04-06,8,64.83,518.64
+ORD2175,Farid Hossain,United States,2026-04-07,3,49.14,147.42
+ORD2419,Dev Patel,Canada,2026-04-10,10,39.36,393.6
+ORD2365,Dev Patel,United States,2026-02-03,3,44.43,133.29
+ORD2229,Carla Diaz,Canada,2026-04-30,6,27.31,163.86
+ORD2283,Hiro Tanaka,Canada,2026-01-04,10,51.28,512.8
+ORD2228,Alice Chen,United States,2026-02-05,6,75.035,450.21
+ORD2100,Farid Hossain,Canada,2026-01-14,2,35.5,71.0
+ORD2410,Farid Hossain,Canada,2026-01-09,5,39.22,196.1
+ORD2053,Grace Kim,United States,2026-05-29,5,42.63,213.15
+ORD2227,Alice Chen,Canada,2026-03-31,11,21.14,232.54
+ORD2476,Dev Patel,United States,2026-02-28,1,44.26,44.26
+ORD2170,Hiro Tanaka,United States,2026-05-15,3,56.82,170.46
+ORD2154,Grace Kim,United States,2026-05-27,3,47.21,141.63
+ORD2251,Bob Martinez,United States,2026-07-13,1,58.77,58.77
+ORD2275,Grace Kim,Canada,2026-05-16,8,35.95,287.6
+ORD2158,Dev Patel,United Kingdom,2026-03-13,2,38.61,77.22
+ORD2271,Bob Martinez,Unknown,2026-04-20,11,42.86,471.46
+ORD2044,Farid Hossain,Canada,2026-04-17,1,54.08,54.08
+ORD2493,Grace Kim,United Kingdom,2026-05-05,5,28.43,142.15
+ORD2113,Farid Hossain,Canada,2026-01-27,7,37.86,265.02
+ORD2323,Alice Chen,Canada,2026-07-03,8,46.49,371.92
+ORD2108,Bob Martinez,United States,2026-04-12,3,43.59,130.77
+ORD2169,Bob Martinez,United States,2026-03-11,5,20.73,103.65
+ORD2079,Dev Patel,United States,2026-07-13,2,39.82,79.64
+ORD2483,Grace Kim,United States,2026-01-04,11,55.95,615.45
+ORD2084,Hiro Tanaka,Canada,2026-06-20,7,49.1,343.7
+ORD2008,Hiro Tanaka,United States,2026-06-27,9,42.2,379.8
+ORD2032,Farid Hossain,United Kingdom,2026-06-01,4,39.46,157.84
+ORD2099,Bob Martinez,United Kingdom,2026-01-26,5,40.79,203.95
+ORD2443,Grace Kim,Canada,2026-06-26,7,47.76,334.32
+ORD2418,Carla Diaz,United Kingdom,2026-03-11,4,61.52,246.08
+ORD2222,Elena Petrova,Canada,2026-06-06,5,47.22,236.1
+ORD2028,Elena Petrova,Canada,2026-04-06,2,36.19,72.38
+ORD2287,Elena Petrova,United States,2026-03-02,11,37.6,413.6
+ORD2376,Carla Diaz,United Kingdom,2026-04-08,6,27.8,166.8
+ORD2055,Grace Kim,United States,2026-06-12,6,45.53,273.18
+ORD2486,Bob Martinez,United States,2026-01-24,8,39.75,318.0
+ORD2397,Elena Petrova,United States,2026-03-12,9,30.23,272.07
+ORD2417,Elena Petrova,Canada,2026-01-12,9,41.77,375.93
+ORD2048,Elena Petrova,United States,2026-02-07,2,46.51,93.02
+ORD2420,Hiro Tanaka,United Kingdom,2026-03-06,2,45.225,90.45
+ORD2360,Elena Petrova,United States,2026-01-22,1,53.94,53.94
+ORD2033,Dev Patel,Unknown,2026-05-08,1,75.035,75.04
+ORD2035,Farid Hossain,United States,2026-01-24,4,47.3,189.2
+ORD2063,Dev Patel,United States,2026-04-18,3,53.38,160.14
+ORD2406,Bob Martinez,Canada,2026-03-25,9,32.31,290.79
+ORD2312,Grace Kim,United States,2026-05-20,2,48.45,96.9
+ORD2234,Dev Patel,United States,2026-05-04,6,29.1,174.6
+ORD2045,Carla Diaz,United Kingdom,2026-02-17,9,35.18,316.62
+ORD2303,Farid Hossain,Canada,2026-02-17,7,44.72,313.04
+ORD2177,Alice Chen,United States,2026-03-14,3,43.04,129.12
+ORD2219,Carla Diaz,United Kingdom,2026-01-11,7,41.91,293.37
+ORD2389,Hiro Tanaka,United States,2026-05-28,1,41.12,41.12
+ORD2296,Carla Diaz,United Kingdom,2026-07-10,5,54.06,270.3
+ORD2021,Carla Diaz,United Kingdom,2026-01-19,8,66.49,531.92
+ORD2248,Alice Chen,United States,2026-06-22,7,34.0,238.0
+ORD2309,Elena Petrova,United States,2026-05-01,8,52.84,422.72
+ORD2199,Elena Petrova,Canada,2026-06-20,5,45.225,226.12
+ORD2137,Elena Petrova,United States,2026-03-03,4,56.23,224.92
+ORD2024,Grace Kim,United States,2026-07-07,11,41.37,455.07
+ORD2184,Alice Chen,United States,2026-06-01,10,45.225,452.25
+ORD2205,Farid Hossain,United States,2026-03-17,8,39.03,312.24
+ORD2134,Bob Martinez,United States,2026-05-28,6,53.64,321.84
+ORD2299,Grace Kim,United Kingdom,2026-02-07,9,30.78,277.02
+ORD2116,Dev Patel,United States,2026-05-03,5,50.2,251.0
+ORD2212,Alice Chen,United States,2026-01-19,3,38.21,114.63
+ORD2462,Elena Petrova,United States,2026-02-02,7,61.61,431.27
+ORD2437,Elena Petrova,United States,2026-05-22,1,46.77,46.77
+ORD2361,Hiro Tanaka,United States,2026-03-10,3,40.47,121.41
+ORD2231,Carla Diaz,Canada,2026-02-23,4,28.33,113.32
+ORD2217,Grace Kim,United States,2026-03-31,1,36.91,36.91
+ORD2056,Elena Petrova,United Kingdom,2026-04-15,10,66.47,664.7
+ORD2480,Alice Chen,Canada,2026-06-09,3,46.21,138.63
+ORD2403,Alice Chen,United States,2026-06-30,7,31.67,221.69
+ORD2375,Alice Chen,United Kingdom,2026-07-01,2,35.56,71.12
+ORD2373,Alice Chen,United States,2026-03-26,1,70.64,70.64
+ORD2181,Farid Hossain,United States,2026-04-28,2,29.66,59.32
+ORD2097,Hiro Tanaka,United Kingdom,2026-03-30,9,56.17,505.53
+ORD2114,Carla Diaz,United States,2026-01-17,11,50.27,552.97
+ORD2278,Farid Hossain,United Kingdom,2026-06-23,11,71.88,790.68
+ORD2118,Elena Petrova,United Kingdom,2026-01-10,7,42.27,295.89
+ORD2440,Dev Patel,United States,2026-06-03,8,59.62,476.96
+ORD2054,Carla Diaz,Canada,2026-02-27,10,32.17,321.7
+ORD2176,Farid Hossain,United States,2026-07-12,9,33.57,302.13
+ORD2327,Alice Chen,United States,2026-05-11,5,7.56,37.8
+ORD2194,Bob Martinez,United States,2026-03-08,1,30.66,30.66
+ORD2198,Farid Hossain,United States,2026-04-09,5,61.63,308.15
+ORD2362,Elena Petrova,United States,2026-03-12,6,34.6,207.6
+ORD2477,Carla Diaz,United States,2026-06-14,3,32.57,97.71
+ORD2182,Alice Chen,United States,2026-04-07,4,42.74,170.96
+ORD2416,Alice Chen,Canada,2026-02-18,7,65.29,457.03
+ORD2354,Farid Hossain,United Kingdom,2026-05-12,6,39.53,237.18
+ORD2103,Carla Diaz,Canada,2026-02-28,1,15.3,15.3
+ORD2220,Grace Kim,Canada,2026-01-07,11,35.55,391.05
+ORD2353,Grace Kim,United States,2026-02-20,8,50.74,405.92
+ORD2338,Farid Hossain,United States,2026-04-21,11,44.07,484.77
+ORD2370,Elena Petrova,United States,2026-07-11,3,49.97,149.91
+ORD2060,Carla Diaz,United Kingdom,2026-06-20,4,43.48,173.92
+ORD2094,Grace Kim,United States,2026-03-05,7,47.54,332.78
+ORD2193,Farid Hossain,Canada,2026-07-11,8,31.7,253.6
+ORD2140,Alice Chen,United States,2026-02-03,11,20.03,220.33
+ORD2148,Bob Martinez,Canada,2026-04-24,10,41.55,415.5
+ORD2202,Grace Kim,United Kingdom,2026-06-25,4,40.56,162.24
+ORD2152,Elena Petrova,Canada,2026-02-11,6,57.85,347.1
+ORD2337,Carla Diaz,United States,2026-04-21,10,34.78,347.8
+ORD2415,Elena Petrova,Canada,2026-07-07,9,52.32,470.88
+ORD2010,Grace Kim,Canada,2026-02-18,1,42.52,42.52
+ORD2269,Dev Patel,United States,2026-03-03,3,37.59,112.77
+ORD2096,Grace Kim,Canada,2026-06-02,4,52.47,209.88
+ORD2210,Grace Kim,United States,2026-01-18,8,56.61,452.88
+ORD2240,Grace Kim,Canada,2026-03-29,4,45.91,183.64
+ORD2057,Elena Petrova,United States,2026-03-16,6,51.52,309.12
+ORD2301,Farid Hossain,United Kingdom,2026-06-21,3,42.3,126.9
+ORD2496,Bob Martinez,Canada,2026-01-12,4,40.01,160.04
+ORD2359,Carla Diaz,United Kingdom,2026-04-03,6,50.99,305.94
+ORD2036,Alice Chen,United States,2026-01-28,3,39.96,119.88
+ORD2457,Alice Chen,United Kingdom,2026-03-24,5,50.6,253.0
+ORD2020,Elena Petrova,United States,2026-03-25,8,42.86,342.88
+ORD2037,Hiro Tanaka,Canada,2026-03-05,2,27.6,55.2
+ORD2332,Bob Martinez,United States,2026-05-01,3,47.77,143.31
+ORD2075,Grace Kim,Canada,2026-01-24,11,37.56,413.16
+ORD2200,Alice Chen,Canada,2026-03-02,2,63.7,127.4
+ORD2077,Farid Hossain,United States,2026-02-06,4,51.04,204.16
+ORD2263,Elena Petrova,United States,2026-03-18,3,50.83,152.49
+ORD2149,Hiro Tanaka,United States,2026-06-12,5,44.59,222.95
+ORD2447,Elena Petrova,Canada,2026-05-02,2,33.13,66.26
+ORD2002,Grace Kim,United Kingdom,2026-04-19,11,63.8,701.8
+ORD2052,Bob Martinez,Canada,2026-05-19,8,55.65,445.2
+ORD2262,Elena Petrova,United States,2026-04-19,8,39.48,315.84
+ORD2253,Carla Diaz,United States,2026-06-02,10,46.06,460.6
+ORD2467,Dev Patel,United Kingdom,2026-02-04,2,49.63,99.26
+ORD2259,Bob Martinez,United States,2026-04-19,10,40.07,400.7
+ORD2333,Grace Kim,United States,2026-05-07,4,21.99,87.96
+ORD2369,Elena Petrova,United States,2026-01-14,11,34.92,384.12
+ORD2321,Carla Diaz,United States,2026-01-29,8,47.17,377.36
+ORD2183,Grace Kim,Canada,2026-02-01,8,44.6,356.8
+ORD2151,Elena Petrova,United Kingdom,2026-06-19,11,24.63,270.93
+ORD2463,Hiro Tanaka,Canada,2026-02-27,7,38.03,266.21
+ORD2302,Farid Hossain,United States,2026-06-16,9,47.34,426.06
+ORD2190,Bob Martinez,United Kingdom,2026-02-24,2,15.44,30.88
+ORD2074,Dev Patel,United States,2026-04-27,9,54.64,491.76
+ORD2348,Alice Chen,United States,2026-03-07,7,32.43,227.01
+ORD2243,Elena Petrova,Canada,2026-03-03,3,48.12,144.36
+ORD2495,Hiro Tanaka,Canada,2026-06-13,1,58.23,58.23
+ORD2087,Carla Diaz,United Kingdom,2026-05-24,8,40.55,324.4
+ORD2143,Hiro Tanaka,United States,2026-01-10,10,59.3,593.0
+ORD2426,Farid Hossain,United States,2026-03-01,10,30.57,305.7
+ORD2266,Grace Kim,United States,2026-04-16,5,45.69,228.45
+ORD2288,Elena Petrova,United States,2026-04-29,4,43.02,172.08
+ORD2136,Dev Patel,United States,2026-03-23,10,53.2,532.0
+ORD2166,Hiro Tanaka,United Kingdom,2026-02-04,8,43.23,345.84
+ORD2083,Hiro Tanaka,United States,2026-04-14,11,36.49,401.39
+ORD2451,Grace Kim,United Kingdom,2026-07-02,9,46.62,419.58
+ORD2421,Alice Chen,Canada,2026-05-13,3,44.97,134.91
+ORD2155,Hiro Tanaka,United Kingdom,2026-05-04,4,33.58,134.32
+ORD2356,Carla Diaz,Canada,2026-03-24,10,34.2,342.0
+ORD2381,Farid Hossain,United Kingdom,2026-06-16,8,23.2,185.6
+ORD2279,Bob Martinez,Canada,2026-03-16,8,36.09,288.72
+ORD2126,Farid Hossain,United States,2026-03-08,9,42.85,385.65
+ORD2195,Dev Patel,Canada,2026-01-23,7,39.81,278.67
+ORD2265,Carla Diaz,United Kingdom,2026-01-07,7,55.83,390.81
+ORD2470,Elena Petrova,United Kingdom,2026-05-10,8,43.89,351.12
+ORD2104,Bob Martinez,United Kingdom,2026-04-04,11,67.08,737.88
+ORD2153,Carla Diaz,Canada,2026-07-10,2,35.61,71.22
+ORD2282,Dev Patel,United States,2026-03-29,9,47.99,431.91
+ORD2391,Grace Kim,Canada,2026-04-05,9,35.25,317.25
+ORD2226,Bob Martinez,United States,2026-07-12,8,27.88,223.04
+ORD2367,Dev Patel,United States,2026-02-19,8,35.71,285.68
+ORD2025,Alice Chen,Canada,2026-05-30,5,63.17,315.85
+ORD2196,Elena Petrova,United States,2026-02-23,1,41.69,41.69
+ORD2064,Bob Martinez,United States,2026-06-27,4,17.19,68.76
+ORD2015,Alice Chen,United States,2026-05-19,10,29.02,290.2
+ORD2297,Carla Diaz,Canada,2026-04-13,4,32.66,130.64
+ORD2371,Bob Martinez,United States,2026-02-04,7,35.14,245.98
+ORD2109,Carla Diaz,United States,2026-05-16,5,54.11,270.55
+ORD2336,Elena Petrova,United States,2026-04-22,3,26.85,80.55
+ORD2308,Farid Hossain,United States,2026-06-30,11,67.11,738.21
+ORD2026,Carla Diaz,Canada,2026-02-03,4,53.44,213.76
+ORD2076,Alice Chen,United States,2026-01-09,4,75.035,300.14
+ORD2043,Dev Patel,United States,2026-02-19,6,51.93,311.58
+ORD2280,Carla Diaz,Canada,2026-04-28,9,26.86,241.74
+ORD2003,Elena Petrova,United States,2026-05-05,8,43.36,346.88
+ORD2469,Alice Chen,United Kingdom,2026-06-27,11,56.68,623.48
+ORD2049,Bob Martinez,Canada,2026-04-20,9,54.83,493.47
+ORD2405,Elena Petrova,United States,2026-03-03,1,43.25,43.25
+ORD2454,Elena Petrova,Canada,2026-02-22,9,44.84,403.56
+ORD2387,Dev Patel,United States,2026-07-07,10,41.47,414.7
+ORD2498,Carla Diaz,United States,2026-02-04,4,37.53,150.12
+ORD2030,Alice Chen,United States,2026-04-19,8,59.48,475.84
+ORD2456,Grace Kim,Unknown,2026-03-27,2,53.07,106.14
+ORD2121,Elena Petrova,United Kingdom,2026-07-12,4,41.65,166.6
+ORD2431,Dev Patel,United Kingdom,2026-04-09,5,52.16,260.8
+ORD2115,Farid Hossain,United Kingdom,2026-04-26,11,39.1,430.1
+ORD2475,Alice Chen,United States,2026-05-07,3,52.18,156.54
+ORD2216,Elena Petrova,United States,2026-01-29,11,36.27,398.97
+ORD2264,Carla Diaz,United Kingdom,2026-02-14,11,32.46,357.06
+ORD2209,Elena Petrova,United Kingdom,2026-04-23,5,27.97,139.85
+ORD2316,Bob Martinez,United Kingdom,2026-05-04,6,42.9,257.4
+ORD2384,Dev Patel,United States,2026-01-13,10,31.77,317.7
+ORD2001,Bob Martinez,United States,2026-05-01,11,51.84,570.24
+ORD2313,Grace Kim,Unknown,2026-06-09,8,36.47,291.76
+ORD2022,Hiro Tanaka,United States,2026-02-27,3,43.87,131.61
+ORD2317,Hiro Tanaka,United Kingdom,2026-02-20,8,65.28,522.24
+ORD2319,Bob Martinez,United States,2026-07-08,4,40.86,163.44
+ORD2007,Elena Petrova,Canada,2026-04-07,3,30.68,92.04
+ORD2141,Elena Petrova,Canada,2026-07-04,8,48.83,390.64
+ORD2086,Grace Kim,United States,2026-01-04,3,38.84,116.52
+ORD2352,Grace Kim,Canada,2026-05-20,9,30.4,273.6
+ORD2478,Hiro Tanaka,United States,2026-03-16,1,27.18,27.18
+ORD2241,Farid Hossain,United States,2026-03-26,5,31.58,157.9
+ORD2471,Farid Hossain,United States,2026-05-22,9,33.17,298.53
+ORD2215,Farid Hossain,United States,2026-06-02,3,55.34,166.02
+ORD2068,Bob Martinez,United States,2026-05-30,10,50.35,503.5
+ORD2050,Farid Hossain,United Kingdom,2026-02-28,8,39.63,317.04
+ORD2398,Elena Petrova,United States,2026-01-10,7,32.03,224.21
+ORD2413,Carla Diaz,Canada,2026-02-04,10,62.63,626.3
+ORD2156,Bob Martinez,United Kingdom,2026-06-02,6,49.1,294.6
+ORD2252,Alice Chen,United States,2026-07-14,11,48.0,528.0
+ORD2395,Bob Martinez,United Kingdom,2026-02-27,8,45.11,360.88
+ORD2468,Bob Martinez,United States,2026-02-22,5,59.85,299.25
+ORD2402,Alice Chen,Unknown,2026-05-05,8,43.51,348.08
+ORD2357,Hiro Tanaka,United States,2026-02-18,10,42.94,429.4
+ORD2254,Dev Patel,United States,2026-02-05,1,52.43,52.43
+ORD2276,Elena Petrova,United States,2026-01-26,7,60.76,425.32
+ORD2178,Bob Martinez,Canada,2026-06-09,8,63.21,505.68
+ORD2281,Grace Kim,Canada,2026-05-16,4,33.47,133.88
+ORD2390,Carla Diaz,United States,2026-04-17,11,52.68,579.48
+ORD2237,Alice Chen,United Kingdom,2026-01-25,10,33.99,339.9
+ORD2071,Hiro Tanaka,United States,2026-07-02,11,40.77,448.47
+ORD2460,Bob Martinez,Canada,2026-07-01,11,30.94,340.34
+ORD2129,Farid Hossain,United States,2026-02-15,6,39.77,238.62
+ORD2144,Alice Chen,United Kingdom,2026-04-15,3,58.92,176.76
+ORD2448,Dev Patel,United States,2026-04-14,5,39.47,197.35
+ORD2335,Carla Diaz,United Kingdom,2026-03-26,1,45.83,45.83
+ORD2133,Alice Chen,United States,2026-01-24,11,22.35,245.85
+ORD2203,Hiro Tanaka,United Kingdom,2026-02-14,3,50.06,150.18
+ORD2393,Alice Chen,United States,2026-01-16,5,48.33,241.65
+ORD2255,Alice Chen,United States,2026-02-02,7,56.92,398.44
+ORD2072,Farid Hossain,United States,2026-07-05,1,53.39,53.39
+ORD2396,Hiro Tanaka,Canada,2026-02-11,6,52.4,314.4
+ORD2235,Alice Chen,United States,2026-03-13,8,51.89,415.12

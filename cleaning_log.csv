@@ -1,0 +1,9 @@
+step,detail,rows_affected
+Remove duplicate rows,exact duplicate rows dropped,11.0
+Standardize names,"trimmed whitespace, applied title case",501.0
+Normalize categories,country values consolidated from 8 to 3 variants,
+Parse dates,reconciled 3 inconsistent date formats into a single datetime column,
+Impute missing unit_price,filled with column median ($45.23),15.0
+Handle missing country,labeled 'Unknown' rather than dropped,13.0
+Fix invalid quantities,corrected negative quantities (data-entry sign errors),4.0
+Cap price outliers,capped values above IQR upper bound ($75.03),9.0

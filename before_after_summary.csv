@@ -1,0 +1,6 @@
+metric,before,after
+Rows,512,501
+Missing cells,31,0
+Duplicate rows,11,0
+Unique country values,8,4
+Negative quantities,4,0
